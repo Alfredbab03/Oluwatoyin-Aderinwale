@@ -1,0 +1,9 @@
+OrderID,Date,CustomerID,Product,Quantity,UnitPrice,ShippingAddress,PaymentMethod,OrderStatus,TrackingNumber,ItemsInCart,CouponCode,ReferralSource,TotalPrice,Recalculated Price
+ORD200107,27-Mar-2023,C16775,Printer,5,$670.75,848 Main St,Gift Card,Shipped,TRK34392124,8,FREESHIP,Instagram,"$3,353.75","$3,353.75"
+ORD200326,1-Jul-2024,C65986,Laptop,5,$670.48,273 Main St,Gift Card,Returned,TRK98353867,5,SAVE10,Facebook,"$3,352.40","$3,352.40"
+ORD200328,28-Feb-2023,C18404,Tablet,5,$674.04,546 Main St,Online,Cancelled,TRK89401624,7,SAVE10,Google,"$3,370.20","$3,370.20"
+ORD200469,26-Nov-2023,C13877,Chair,5,$676.98,893 Main St,Cash,Cancelled,TRK17254691,5,NONE,Facebook,"$3,384.90","$3,384.90"
+ORD200632,2-May-2023,C67260,Laptop,5,$678.16,463 Main St,Gift Card,Delivered,TRK38229104,7,WINTER15,Facebook,"$3,390.80","$3,390.80"
+ORD200789,17-Aug-2023,C57276,Tablet,5,$691.28,183 Main St,Online,Delivered,TRK75899752,10,SAVE10,Email,"$3,456.40","$3,456.40"
+ORD201065,30-Oct-2023,C47778,Printer,5,$666.80,488 Main St,Debit Card,Delivered,TRK79504329,7,SAVE10,Referral,"$3,334.00","$3,334.00"
+ORD201122,7-Jun-2023,C38840,Monitor,5,$678.19,766 Main St,Online,Returned,TRK32496970,8,NONE,Facebook,"$3,390.95","$3,390.95"

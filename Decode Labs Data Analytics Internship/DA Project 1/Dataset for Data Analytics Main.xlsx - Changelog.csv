@@ -1,0 +1,11 @@
+,Issues Noted,Issues Noted,Issues Noted
+1,Date was hashed and not format,"The date column was set to short date, and then formatted to proper datetime ""8-May-2023""  ",All 1200 in the date column
+2,No duplicate was found ,No action needed,0
+3,Recalculated the total price ,Quantity * Unit Price,All 1200 in both columns
+4,No Whitespace or Case format issues in texts columns,No action needed,0
+,No negative value in numeric columns,No action needed,0
+5,309 CouponCode missing text,Filled with None using conditional formatting to indicate no coupon used,309
+6,Unit Price and Total price format,"Unit Price and Total Price columns were selected, formatted to currency",All 1200
+7,Month and Year column adding ,Extracted from the Date format,All 1200
+8,Unit Price and Total price float inconsistency,Rounded both columns to 2 decimal places,All 1200
+9 ,"Length of the OrderID, CustomerID, and TrackingNumber",Length of the column was checked using the LEN function and conditional formatting was used to check if value was equal to the specific column length,All 1200
